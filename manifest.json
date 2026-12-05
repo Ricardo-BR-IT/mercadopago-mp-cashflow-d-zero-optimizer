@@ -1,0 +1,27 @@
+{
+  "slug": "mercadopago-mp-cashflow-d-zero-optimizer",
+  "name": "MP-Cashflow-D-Zero-Optimizer",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • Financial Reconciliation & Liquidity Management",
+  "pitch_summary": "Automates the reconciliation of net settlement amounts by calculating the exact fee variance between D+0, D+14, and D+30 liberation cycles, identifying discrepancies between expected PIX/Credit net payouts and actual bank deposits.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "reconcile_payout_variance",
+    "calculate_effective_fee_rate",
+    "flag_unmatched_settlement_ids"
+  ],
+  "sample_payload": {
+    "transaction_id": "1234567890",
+    "liberation_date_target": "2023-10-27",
+    "fee_structure_id": "standard_checkout_pro",
+    "expected_net_amount": 98.5,
+    "actual_received_amount": 97.2,
+    "is_pix_transaction": true
+  },
+  "scopes": [
+    "read",
+    "payments.read",
+    "offline_access"
+  ],
+  "payment_url": "https://buy.stripe.com/14A9AVbslg8G3tWfQD9MZ3r"
+}
